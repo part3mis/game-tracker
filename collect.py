@@ -8,6 +8,11 @@ GAMES = {
     1245620: "Elden Ring",
     413150: "Stardew Valley",
     1086940: "Baldur's Gate 3",
+    3764200: "Resident Evil Requiem",
+    1903340: "Clair Obscur: Expedition 33",
+    252490: "Rust",
+    990080: "Hogwarts Legacy",
+    3240220: "GTA V Enhanced",
 }
 
 PLAYERS_URL = "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/"
