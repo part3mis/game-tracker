@@ -2,7 +2,7 @@ name: Daily snapshot
 
 on:
   schedule:
-    - cron: "17 16 * * *"  # 16:17 UTC, about 8:17 AM in California in winter
+    - cron: "17 */4 * * *"  # every 4 hours
   workflow_dispatch:        # adds a button to run it by hand
 
 jobs:
